@@ -1,0 +1,25 @@
+# Snapshot repo: text and small files only. Everything here stays on disk, just not in history.
+.venv/
+**/node_modules/
+**/dist/
+**/__pycache__/
+*.pyc
+.cloud-attachments/
+.freebuff/
+
+# Large binaries live on disk only
+*.pdf
+*.zip
+*.7z
+*.step
+*.stl
+*.mp4
+*.mov
+*.webm
+
+# Local backups and scratch
+*.bak
+*.bak-*
+*.orig
+*.tmp
+*.log
