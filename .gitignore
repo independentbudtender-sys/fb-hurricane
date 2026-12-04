@@ -17,6 +17,13 @@
 *.mov
 *.webm
 
+# Secrets must never be tracked: one key.txt with a live NVIDIA token was committed before this line
+# existed, and it is still in history — the key itself needs rotating at the provider.
+*.key
+*.pem
+2-DoDo/home2/key.txt
+**/key.txt
+
 # Local backups and scratch
 *.bak
 *.bak-*
