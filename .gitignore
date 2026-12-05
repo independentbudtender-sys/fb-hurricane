@@ -1,35 +1,21 @@
-# Snapshot repo: text and small files only. Everything here stays on disk, just not in history.
-.venv/
-**/node_modules/
-**/dist/
-**/__pycache__/
-*.pyc
-.cloud-attachments/
-.freebuff/
+# This repository is the site and nothing else.
+#
+# Everything not named below stays on the machine it was made on: case notes,
+# letters, evidence, the other lines of work, keys. Ignore everything, then
+# allow back only the files the five pages need to render.
 
-# Large binaries live on disk only
-*.pdf
-*.zip
-*.7z
-*.step
-*.stl
-*.mp4
-*.mov
-*.webm
-
-# Secrets must never be tracked: one key.txt with a live NVIDIA token was committed before this line
-# existed, and it is still in history — the key itself needs rotating at the provider.
-*.key
-*.pem
-2-DoDo/home2/key.txt
-**/key.txt
-
-# Personal identity documents stay on disk and out of the repo and its history
-4-DV/case-dv/evidence/id-own-*.jpg
-
-# Local backups and scratch
-*.bak
-*.bak-*
-*.orig
-*.tmp
-*.log
+/*
+!/.gitignore
+!/build.py
+!/qa_data.py
+!/skin.css
+!/log-source.html
+!/index.html
+!/route.html
+!/qa.html
+!/misdemeanor.html
+!/log.html
+!/img/
+!/favicon.svg
+!/social-card.png
+!/social-card.html
