@@ -24,6 +24,9 @@
 2-DoDo/home2/key.txt
 **/key.txt
 
+# Personal identity documents stay on disk and out of the repo and its history
+4-DV/case-dv/evidence/id-own-*.jpg
+
 # Local backups and scratch
 *.bak
 *.bak-*
