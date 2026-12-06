@@ -6,10 +6,9 @@
 
 /*
 !/.gitignore
-!/build.py
+!/.nojekyll
 !/qa_data.py
 !/skin.css
-!/log-source.html
 !/index.html
 !/route.html
 !/qa.html
