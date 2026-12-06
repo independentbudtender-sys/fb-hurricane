@@ -7,8 +7,6 @@
 /*
 !/.gitignore
 !/.nojekyll
-!/qa_data.py
-!/skin.css
 !/index.html
 !/route.html
 !/qa.html
@@ -17,4 +15,3 @@
 !/img/
 !/favicon.svg
 !/social-card.png
-!/social-card.html
