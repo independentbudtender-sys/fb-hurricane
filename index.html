@@ -133,8 +133,8 @@ figcaption{font-size:10px;letter-spacing:.22em;text-transform:uppercase;
 
 <div class="box">
   <p class="meta">The storm</p>
-  <audio controls loop preload="none" src="audio/storm.mp3" style="width:100%;color-scheme:dark"></audio>
-  <p class="small" style="margin:12px 0 0">Wind, rain and two rolls of thunder. Twenty-two seconds, on a loop. It plays only when you press play.</p>
+  <audio id="storm" autoplay controls loop preload="auto" src="audio/storm.mp3" style="width:100%;color-scheme:dark"></audio>
+  <p class="small" style="margin:12px 0 0">Wind, rain and two rolls of thunder. Twenty-two seconds, on a loop. It starts by itself; press pause to stop it.</p>
 </div>
 
 <div class="box warn">
@@ -181,4 +181,16 @@ figcaption{font-size:10px;letter-spacing:.22em;text-transform:uppercase;
 <p>Short pages. Free to read. No sign up. Not legal advice. Not a lawyer. Just the paper you can ask for, and the order to ask in.</p>
 
 <footer><a href="route.html">The plan</a> · <a href="qa.html">Questions</a> · <a href="misdemeanor.html">Misdemeanor only</a> · <a href="log.html">If you want to know how it was made</a></footer>
-</div></body></html>
+</div><script>
+  (function () {
+    var a = document.getElementById('storm');
+    if (!a) return;
+    var go = function () { var p = a.play(); if (p && p.catch) p.catch(function () {}); };
+    go();
+    var once = function () { go(); document.removeEventListener('pointerdown', once); document.removeEventListener('keydown', once); };
+    document.addEventListener('pointerdown', once);
+    document.addEventListener('keydown', once);
+  })();
+</script>
+</body>
+</html>
