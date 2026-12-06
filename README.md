@@ -2,7 +2,7 @@
 
 Five plain pages for the first days after an arrest: the paper to ask for, the order to do it in, and what to read before you answer anyone.
 
-**Live: https://independentbudtender-sys.github.io/fb-hurricane/**
+**Live: https://fb-hurricane-ykff8o.freebuff.site/**
 
 ## The pages
 
