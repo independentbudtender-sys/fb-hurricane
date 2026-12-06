@@ -12,6 +12,10 @@ Five plain pages for the first days after an arrest: the paper to ask for, the o
 - **[Questions](qa.html)** — 61 questions and short answers: dates, the offer, work, money, family.
 - **[If you want to know how it was made](log.html)** — the chat that built the site, oldest first.
 
+## Made with free AI
+
+Every part of this was done by free AI. The five pages, the three pictures, the icon, the social card and the words on them were all made with [Freebuff](https://freebuff.com), an agent that is free to download and works on a phone. No one wrote the HTML by hand, no paid tool touched it, and the host is free too.
+
 ## What this is built from
 
 Five HTML files, three photographs, one icon and one social card — that is the whole repository. No script, no stylesheet file (one set of rules is inlined in every page), no server, no analytics, no web fonts. Open `index.html` in a browser and it works, online or off.
