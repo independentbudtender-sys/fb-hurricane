@@ -7,6 +7,7 @@
 /*
 !/.gitignore
 !/.nojekyll
+!/README.md
 !/index.html
 !/route.html
 !/qa.html
