@@ -18,9 +18,11 @@ Every part of this was done by free AI. The five pages, the three pictures, the 
 
 ## What this is built from
 
-Five HTML files, three photographs, one icon and one social card — that is the whole repository. No script, no stylesheet file (one set of rules is inlined in every page), no server, no analytics, no web fonts. Open `index.html` in a browser and it works, online or off.
+Five HTML files, three photographs, one icon, one social card and one sound — that is the whole repository. No script, no stylesheet file (one set of rules is inlined in every page), no server, no analytics, no web fonts. Open `index.html` in a browser and it works, online or off.
 
 [Freebuff](https://freebuff.com) is named on every page because the guide is built around it: a free AI agent that opens the file you hand it — the police report, the charge sheet, the paper from your court date — reads the pages, checks the dates, and tells you what is missing and what to ask for next. Phone only, Android or iPhone, no computer. Code mode opens the file; plain chat mode just talks.
+
+The storm on the front page is generated wind and rain, twenty-two seconds looping, made from noise on the machine that built the site. No recording, no song, no licence, nothing to credit. It has no autoplay: it starts when a reader presses play, and not before.
 
 ## What this is not
 
